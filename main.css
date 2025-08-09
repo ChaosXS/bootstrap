@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+    min-height: 100vh;
+    padding: 2rem 0;
+    color: #222;
+}
+
+.container {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    padding: 3rem 2rem;
+    max-width: 600px;
+    margin: auto;
+}
+
+h1, h2 {
+    font-weight: 600;
+    color: #334e68;
+    letter-spacing: 1px;
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin-bottom: 1.5rem;
+}
+
+h2 {
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #3b4a6b;
+}
+
+.form-control {
+    border-radius: 8px;
+    border: 2px solid #d1d9e6;
+    padding: 12px 15px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #5c9ded;
+    box-shadow: 0 0 8px rgba(92, 157, 237, 0.4);
+    outline: none;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    padding: 12px 30px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(118, 75, 162, 0.4);
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+    box-shadow: 0 8px 20px rgba(118, 75, 162, 0.7);
+}
+
+.alert {
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.accordion-button {
+    background: #f0f4f8;
+    color: #334e68;
+    font-weight: 600;
+    border-radius: 10px;
+    box-shadow: inset 0 0 5px #cbd5e1;
+    transition: background 0.3s ease;
+}
+
+.accordion-button:not(.collapsed) {
+    background: #667eea;
+    color: #fff;
+    box-shadow: none;
+}
+
+.accordion-body {
+    font-size: 1rem;
+    color: #4a5568;
+}
